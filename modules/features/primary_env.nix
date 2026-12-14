@@ -73,7 +73,7 @@
         pkgs.chezmoi
         pkgs.kitty
         pkgs.signal-desktop
-        pkgs.discord
+        pkgs.discord-ptb
         selfpkgs.wrapped-helix
         selfpkgs.nh
       ];
